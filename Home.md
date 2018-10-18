@@ -9,9 +9,13 @@ It is also hoped that chat histories can be made visible to newcomers to the cha
 Currently this project will use Firebase, but not necessarily so in the future.
 ![Teacher Overview](http://www.u8nc.com.au/apps/teamchat/TacherOverview.png)
 Leader Overview
+class properties and description
 ![Teacher Overview](http://www.u8nc.com.au/apps/teamchat/TeacherSelection.png)
 Leader Selection
-![Teacher Overview](http://www.u8nc.com.au/apps/teamchat/TacherInteraction.png)
+class properties and description
+![Teacher Overview](http://www.u8nc.com.au/apps/teamchat/TeacherInteraction.png)
 Leader Interaction
+class properties and description
 ![Teacher Overview](http://www.u8nc.com.au/apps/teamchat/StudentView.png)
 Student view
+class properties and description
